@@ -3,6 +3,8 @@ Subscription-based API for detecting waste from images for developers, SaaS plat
 
 Cloud Waste Detection API
 
+Cloud Waste Detection API is operated by Quimztech Solutions.
+
 An API for developers, SaaS platforms, and AI automation tools to detect waste from images using AI.
 
 Who is this for
